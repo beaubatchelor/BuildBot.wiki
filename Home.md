@@ -1,1 +1,32 @@
 # Welcome to the BuildBot wiki!
+This bot was made at [LiquidHacks 2020](link) on November 6th-8th. 
+[Devpost](https://devpost.com/software/buildbot)
+
+## Description
+
+Buildbot is a ...
+
+## Technology Stack
+- Python
+- Heroku
+- Discord.py
+- BeautifulSoup
+- + more
+
+## Usage Guidelines
+
+| Commands and Parameters | Examples of usage | Description |
+| :--- | :--- | --- |
+| **acronym** | /bb | Acronym for the bot, use before command. |
+| **build** | /bb build <championName> | Provides the best build for that champion as per our algorithm. |
+| **stat** | /bb stat <championName> | Provides important statistics like w/l, pickrate, etc.. |
+| **liquipedia** | tba | tba |
+
+
+
+## Team members
+
+- Zach
+- Beau
+- Alicia
+- Tom
