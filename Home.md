@@ -1,11 +1,6 @@
-# BuildBot
-Bot to look up character builds
-
-
-
 # Welcome to the BuildBot wiki!
 This bot was made at [LiquidHacks 2020](https://twitter.com/TeamLiquid/status/1324881547305082880?s=20) on November 6th-8th. 
-
+Bot to look up character builds
 [Devpost](https://devpost.com/software/build-bot?ref_content=user-portfolio&ref_feature=in_progress)
 
 ## Description
