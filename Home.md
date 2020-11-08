@@ -1,6 +1,7 @@
 # Welcome to the BuildBot wiki!
 This bot was made at [LiquidHacks 2020](https://liquidhacks.devpost.com/) on November 6th-8th.  
-![BuildBot](https://cdn.discordapp.com/attachments/774459422113267723/774838697274900480/BB-GIF.gif)
+![BuildBot](https://cdn.discordapp.com/attachments/774459422113267723/774838697274900480/BB-GIF.gif)  
+
 [Devpost](https://devpost.com/software/build-bot?ref_content=user-portfolio&ref_feature=in_progress)
 
 ## Description
