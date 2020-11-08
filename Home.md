@@ -21,7 +21,6 @@ BuildBot is a bot made with the intent to help League of Legends players enhance
 | **build** | !bb build <championName> | Provides the best build for that champion as per our algorithm. |
 | **counters** | !bb counter <championName> | Provides best and worst picks against given <championName> |
 | **stats** | !bb stats <championName> | Provides statistics about a given character for anyone who might require them. |
-
 | **help** | !bb help | Outputs documentation links and command guidelines. |
 | **liquipedia** | !bb | tba |
 
