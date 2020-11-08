@@ -30,3 +30,5 @@ BuildBot is a bot made with the intent to help League of Legends players enhance
 - Beau
 - Alicia
 - Tom 
+
+![BuildBot](https://cdn.discordapp.com/attachments/774459422113267723/774838697274900480/B
