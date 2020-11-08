@@ -7,6 +7,8 @@ This bot was made at [LiquidHacks 2020](https://liquidhacks.devpost.com/) on Nov
 
 # [Download here!](https://discord.com/oauth2/authorize?client_id=774151980159205378&scope=bot&permissions=392256)
 
+# [Join our Discord server here!!](https://discord.gg/wRXw74rsNw)
+
 ## Description
 
 BuildBot is a bot made with the intent to help League of Legends players enhance their ranked experience at all ranks. The bot permits you to look up character builds and it will automatically find the top guides based on specific criteria from Mobafire. This will permit you to make that some calculated choices during the short champion selection screen. We hope to incorporate what we evaluate as essential functionality for ranked play and will eventually consider adding fun aspects.
